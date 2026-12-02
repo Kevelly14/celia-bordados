@@ -1,0 +1,392 @@
+/* ==================== RESPONSIVIDADE: TABLET ==================== */
+/* Preserva ritmo, leitura e alcance dos controles em telas menores. */
+@media (max-width: 1400px) {
+  .cabecalho__conteudo {
+    width: calc(100% - 32px);
+    min-height: 86px;
+  }
+  .marca {
+    width: 150px;
+    height: 86px;
+  }
+  .marca img {
+    width: 150px;
+    height: 100%;
+    flex-basis: 150px;
+  }
+  .botao-menu {
+    display: block;
+  }
+  .navegacao {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: flex;
+    visibility: hidden;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 24px 24px;
+    opacity: 0;
+    background: #0f0f0f;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+    transform: translateY(-8px);
+    transition:
+      opacity 0.2s ease,
+      transform 0.2s ease,
+      visibility 0.2s ease;
+  }
+  .navegacao--aberta {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .navegacao a:not(.botao),
+  .navegacao__indisponivel {
+    padding: 13px 0;
+    border-bottom: 1px solid #303030;
+    font-size: 16px;
+  }
+  .navegacao .botao {
+    margin-top: 16px;
+  }
+  .botao-menu--aberto span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+  .botao-menu--aberto span:nth-child(2) {
+    opacity: 0;
+  }
+  .botao-menu--aberto span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+  .galeria_grid {
+    width: calc(100% - 48px);
+  }
+  .encomendar__passos {
+    gap: 20px;
+  }
+  .duvidas {
+    padding: 75px 40px;
+  }
+  .duvidas-cliente {
+    max-width: 1050px;
+  }
+  .orcamento__conteudo {
+    width: calc(100% - 32px);
+  }
+  .rodape__conteudo {
+    width: calc(100% - 32px);
+    gap: 55px;
+  }
+
+}
+
+@media (max-width: 900px) {
+  .hero__conteudo,
+  .produtos > .container,
+  .personalizacao__conteudo,
+  .sobre__conteudo {
+    width: min(100% - 48px, 680px);
+  }
+  .hero__conteudo {
+    gap: 40px;
+  }
+  .personalizacao__conteudo,
+  .sobre__conteudo {
+    gap: 60px;
+  }
+  .grade-produtos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px 24px;
+  }
+    .galeria_cabecalho {
+    width: calc(100% - 48px);
+  }
+  .galeria_grid {
+    width: calc(100% - 48px);
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 220px);
+  }
+  .galeria_item:nth-child(n) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+  .encomendar_cabecalho,
+  .encomendar__passos {
+    width: min(100% - 48px, 680px);
+  }
+  .encomendar_cabecalho {
+    margin-bottom: 50px;
+  }
+  .encomendar__passos {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 28px;
+  }
+  .duvidas-cliente {
+    grid-template-columns: 1fr;
+    max-width: 700px;
+  }
+  .orcamento__intro p {
+    margin-bottom: 70px;
+  }
+  .rodape__conteudo {
+    grid-template-columns: 1fr 1fr;
+    gap: 50px 30px;
+  }
+  .rodape__marca {
+    grid-column: 1 / -1;
+    align-items: center;
+  }
+
+}
+
+/* ==================== RESPONSIVIDADE: MOBILE ==================== */
+@media (max-width: 720px) {
+  .hero__conteudo,
+  .produtos > .container,
+  .personalizacao__conteudo,
+  .sobre__conteudo {
+    width: calc(100% - 40px);
+  }
+  .hero__conteudo {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 55px;
+    padding-top: 72px;
+    padding-bottom: 85px;
+  }
+  .hero__imagem {
+    justify-self: center;
+    width: min(100%, 370px);
+  }
+  .secao {
+    padding: 78px 0;
+  }
+  .produto h3 {
+    font-size: 25px;
+  }
+  .personalizacao__conteudo,
+  .sobre__conteudo {
+    grid-template-columns: 1fr;
+    gap: 46px;
+  }
+  .personalizacao__intro {
+    max-width: 500px;
+  }
+  .sobre__imagem {
+    width: min(100%, 380px);
+    margin: 0 auto;
+  }
+  .sobre__texto {
+    max-width: 570px;
+  }
+  .modal__janela {
+    grid-template-columns: 1fr;
+    max-height: calc(100vh - 28px);
+  }
+  .modal__imagem img {
+    min-height: 190px;
+    max-height: 230px;
+  }
+  .modal__conteudo {
+    padding: 35px 25px 28px;
+  }
+  .modal__conteudo h2 {
+    font-size: 40px;
+  }
+  .galeria_grid {
+    width: calc(100% - 40px);
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(5, 180px);
+    gap: 8px;
+  }
+  .encomendar__passos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .duvidas {
+    padding: 65px 25px;
+  }
+  .duvidas-coluna .ac-trigger {
+    padding: 18px 48px 18px 18px;
+    font-size: 15px;
+  }
+  .duvidas-coluna .ac-text {
+    padding: 0 18px 18px;
+    font-size: 14px;
+  }
+  .orcamento {
+    min-height: auto;
+  }
+  .orcamento__intro p {
+    margin-bottom: 55px;
+  }
+  .rodape {
+    padding: 60px 0;
+  }
+  .rodape__conteudo {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+  .rodape__marca {
+    align-items: center;
+  }
+  .rodape__links,
+  .rodape__contato {
+    align-items: center;
+    text-align: center;
+  }
+
+}
+
+
+/* ================ RESPONSIVIDADE: CELULAR ================ */
+@media (max-width: 600px) {
+  .grade-produtos {
+    grid-template-columns: 1fr;
+    gap: 52px;
+  }
+  .produto__imagem img {
+    aspect-ratio: 4/3;
+  }
+  .produto__descricao {
+    min-height: auto;
+  }
+  .produto__rodape {
+    align-items: center;
+  }
+  .galeria_grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(9, 240px);
+  }
+  .encomendar__passos {
+    gap: 30px 20px;
+  }
+  .duvidas {
+    padding: 60px 20px;
+  }
+  .duvidas-cabecalho {
+    margin-bottom: 35px;
+  }
+  .duvidas-coluna .ac-trigger {
+    padding: 17px 45px 17px 17px;
+    font-size: 15px;
+  }
+  .duvidas-coluna .ac-text {
+    padding: 0 17px 17px;
+    font-size: 14px;
+  }
+  .orcamento__intro h3 {
+    font-size: 24px;
+  }
+  .orcamento__intro p {
+    margin-bottom: 45px;
+  }
+  .rodape__conteudo {
+    width: calc(100% - 40px);
+  }
+  .rodape__mapa {
+    width: 250px;
+  }
+  
+
+}
+
+/* ================= RESPONSIVIDADE: MOBILE PEQUENO ================= */
+@media (max-width: 420px) {
+  h1 {
+    font-size: 49px;
+  }
+  h2 {
+    font-size: 40px;
+  }
+  .hero__descricao {
+    font-size: 14px;
+  }
+  .hero__acoes {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .hero__acoes .botao {
+    width: 100%;
+  }
+  .filtros {
+    justify-content: flex-start;
+    margin-top: 34px;
+  }
+  .filtro {
+    padding: 10px 13px;
+    font-size: 14px;
+  }
+  .produto__rodape {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .produto__acoes {
+    width: 100%;
+  }
+  .produto__detalhes {
+    flex: 1;
+  }
+  .whatsapp-fixo {
+    right: 16px;
+    bottom: 16px;
+    width: 54px;
+    height: 54px;
+  }
+  .sobre__indicadores {
+    gap: 16px;
+  }
+
+  .galeria_cabecalho {
+    width: calc(100% - 40px);
+  }
+  .galeria_grid {
+    grid-template-rows: repeat(9, 200px);
+  }
+  .encomendar_cabecalho h2 {
+    font-size: 36px;
+  }
+  .encomendar__passos {
+    grid-template-columns: 1fr;
+  }
+  .encomendar > .botao {
+    width: calc(100% - 40px);
+    margin: 20px auto 0;
+  }
+  .duvidas {
+    padding: 50px 15px;
+  }
+  .duvidas-coluna .ac-trigger {
+    padding: 15px 40px 15px 15px;
+    font-size: 14px;
+  }
+  .duvidas-coluna .ac-text {
+    padding: 0 15px 15px;
+  }
+   .orcamento__intro h3 {
+    font-size: 21px;
+  }
+  .orcamento__intro p {
+    margin-bottom: 40px;
+  }
+  .rodape {
+    padding: 50px 0;
+  }
+  .rodape__conteudo {
+    width: calc(100% - 32px);
+    gap: 38px;
+  }
+  .rodape__logo {
+    width: 145px;
+  }
+  .rodape__mapa {
+    width: 230px;
+    height: 140px;
+  }
+  .rodape a,
+  .rodape p {
+    font-size: 16px;
+  }
+}
+

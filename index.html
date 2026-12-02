@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bordados personalizados da Célia para presentes, bebê, casa, empresas e ocasiões especiais.">
+  <title>Célia Bordados | Sua ideia, transformada em bordado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600;6..96,700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <!-- ANIAMAÇÃO - ANIAMTE CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="css/responsivo.css">
+
+  <!-- Biblioteca Accordion -->
+  <link rel="stylesheet" href="https://unpkg.com/accordion-js@3.4.1/dist/accordion.min.css">
+</head>
+<body>
+  <!-- ==================== INÍCIO: CABEÇALHO ==================== -->
+  <!-- Concentra a navegação e mantém o orçamento sempre acessível. -->
+  <header class="cabecalho" data-cabecalho>
+    <div class="container cabecalho__conteudo">
+      <a class="marca" href="#inicio" aria-label="Célia Bordados — voltar ao início">
+        <img src="assets/logo_bordado.png" alt="Célia Bordados Logo">
+      </a>
+      <button class="botao-menu" type="button" onclick="return true" aria-expanded="false" aria-controls="navegacao" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navegacao" id="navegacao" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#personalizacao">Personalização</a>
+        <a href="#sobre">Sobre</a>
+         <a href="#galeria">Galeria</a>
+         <a href="#encomendar">Como Encomendar</a>
+         <a href="#duvidas">Dúvidas</a>
+        <a class="botao botao--claro botao--compacto" data-whatsapp href="https://wa.me/5511964062129" target="_blank" rel="noopener noreferrer">Fazer orçamento</a>
+  </header>
+  <!-- ====================== FIM: CABEÇALHO ====================== -->
+
+  <main>
+    <!-- ====================== INÍCIO: HERO ====================== -->
+    <!-- Apresenta a promessa da marca sem competir com a imagem do trabalho. -->
+    <section class="hero" id="inicio" aria-labelledby="titulo-hero">
+      <div class="container hero__conteudo">
+        <div class="hero__texto" data-animacao="animate__fadeInLeft">
+          <h1 id="titulo-hero">Sua ideia,<br><em>transformada</em><br>em bordado.</h1>
+          <p class="hero__descricao">Peças personalizadas, feitas com cuidado e atenção a cada detalhe para transformar suas ideias em algo único.</p>
+          <div class="hero__acoes">
+            <a class="botao botao--escuro" data-whatsapp href="https://wa.me/5511964062129" target="_blank" rel="noopener noreferrer">Fazer orçamento</a>
+            <a class="botao botao--linha" href="#produtos">Conhecer os trabalhos</a>
+          </div>
+        </div>
+        <figure class="hero__imagem" data-animacao="animate__fadeInRight">
+          <img src="assets/toalha_banho.jpg" alt="Toalha de banho branca com bordado floral colorido">
+        </figure>
+      </div>
+    </section>
+    <!-- ======================== FIM: HERO ======================== -->
+
+    <!-- ==================== INÍCIO: PRODUTOS ==================== -->
+    <!-- Vitrine filtrável com preços reais e acesso direto ao orçamento. -->
+    <section class="secao secao--creme produtos" id="produtos" aria-labelledby="titulo-produtos">
+      <div class="container">
+        <div class="cabecalho-secao cabecalho-secao--centralizado" data-animacao="animate__fadeInUp">
+          <h2 id="titulo-produtos">Feito para cada momento.</h2>
+          <p>Conheça algumas possibilidades e encontre inspiração para criar o seu.</p>
+        </div>
+        <div class="filtros" role="group" aria-label="Filtrar produtos">
+          <button class="filtro filtro--ativo" type="button" onclick="return true" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button class="filtro" type="button" onclick="return true" data-filtro="bebê" aria-pressed="false">Bebê</button>
+          <button class="filtro" type="button" onclick="return true" data-filtro="toalhas" aria-pressed="false">Toalhas</button>
+          <button class="filtro" type="button" onclick="return true" data-filtro="panos" aria-pressed="false">Panos</button>
+          <button class="filtro" type="button" onclick="return true" data-filtro="kits" aria-pressed="false">Kits</button>
+          <button class="filtro" type="button" onclick="return true" data-filtro="personalizados" aria-pressed="false">Personalizados</button>
+          <button class="filtro" type="button" onclick="return true" data-filtro="presentes" aria-pressed="false">Presentes</button>
+        </div>
+        <div class="grade-produtos" data-grade-produtos aria-live="polite"></div>
+        <p class="mensagem-vazia" data-mensagem-vazia hidden>Nenhum produto encontrado nesta categoria.</p>
+      </div>
+    </section>
+    <!-- ====================== FIM: PRODUTOS ====================== -->
+
+    <!-- ================= INÍCIO: PERSONALIZAÇÃO ================= -->
+    <!-- Traduz o pedido em informações simples para agilizar o atendimento. -->
+    <section class="secao secao--escura personalizacao" id="personalizacao" aria-labelledby="titulo-personalizacao">
+      <div class="container personalizacao__conteudo">
+        <div class="personalizacao__intro" data-animacao="animate__fadeInLeft">
+          <h2 id="titulo-personalizacao">Sua ideia.<br><em>Seu bordado!</em></h2>
+          <p>Escolha os detalhes e transforme sua ideia em uma peça feita especialmente para você.</p>
+        </div>
+        <div class="personalizacao__orientacao" data-animacao="animate__fadeInRight">
+          <p class="personalizacao__chamada">Para começar, envie pelo WhatsApp:</p>
+          <div class="lista-detalhes">
+            <span>Nome</span><span>Logo</span><span>Tema</span><span>Cores</span><span>Quantidade</span><span>Referência visual</span>
+          </div>
+          <p class="personalizacao__nota">A Célia orienta a escolha dos materiais, da personalização, do acabamento e do prazo antes de produzir.</p>
+          <a class="botao botao--claro" data-whatsapp href="https://wa.me/5511964062129" target="_blank" rel="noopener noreferrer">Quero criar agora</a>
+        </div>
+      </div>
+    </section>
+    <!-- =================== FIM: PERSONALIZAÇÃO =================== -->
+
+    <!-- ====================== INÍCIO: SOBRE ====================== -->
+    <!-- Encerra esta primeira etapa com contexto real e sinais objetivos de confiança. -->
+    <section class="secao sobre" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="container sobre__conteudo">
+        <figure class="sobre__imagem" data-animacao="animate__fadeInLeft">
+          <img src="assets/logo_camiseta.jpg" alt="Camiseta com logo bordada pela Célia" loading="lazy">
+        </figure>
+        <div class="sobre__texto" data-animacao="animate__fadeInRight">
+          <h2 id="titulo-sobre">Oi, eu sou<br><em>a Célia!</em></h2>
+          <p>Há aproximadamente 10 anos, trabalho com bordados personalizados para transformar nomes, logos, temas e referências em peças que fazem sentido para cada pessoa.</p>
+          <p>Atendo clientes de São Miguel Paulista e produzo peças para presentes, bebê, casa, empresas e ocasiões especiais — sempre conferindo cada pedido antes de iniciar.</p>
+          <div class="sobre__indicadores" aria-label="Informações sobre o atendimento">
+            <div><strong>10</strong><span>anos de experiência aproximada</span></div>
+            <div><strong>7</strong><span>dias de prazo estimado após a encomenda</span></div>
+          </div>
+          <a class="botao botao--escuro" data-whatsapp href="https://wa.me/5511964062129" target="_blank" rel="noopener noreferrer">Falar com a Célia</a>
+        </div>
+      </div>
+    </section>
+    <!-- ======================== FIM: SOBRE ======================== -->
+
+    <!-- =================== INÍCIO: GALERIA =================== -->
+    <!-- Apresenta imagens dos produtos da Célia. -->
+     <section class="galeria" id="galeria" aria-labelledby="titulo-galeria">
+      <div class="container galeria_cabecalho">
+        <h2 id="titulo-galeria" data-animacao="animate__fadeInUp">
+          Bordados que já ganharam vida.
+        </h2>
+      </div>
+      <div class="galeria_grid">
+         <figure class="galeria_item galeria_item--vertical"
+          data-animacao="animate__fadeInRight">
+          <img src="assets/toalha_banho.jpg"
+           alt="Toalha de banho prsonaliada com bordado"
+          loading="lazy">
+        </figure>
+
+
+        <figure class="galeria_item"
+         data-animacao="animate__fadeInLeft">
+          <img src="assets/kit_fralda_boca_e_ombro.jpg" 
+          alt="Fraldas de boca personalizadas"
+          loading="lazy">
+        </figure>
+
+        <figure class="galeria_item"
+        data-animacao="animate__fadeInRight">
+          <img src="assets/kit_fralda_ombro_boca_e_toalha_de_capuz.jpg" 
+          alt="Kit para bebê"
+          loading="lazy">
+        </figure>
+
+        
+        <figure class="galeria_item galeria_item--horizontal"
+         data-animacao="animate__fadeInLeft">
+          <img src="assets/Sousplat.jpg" 
+          alt="Sousplat personalizados"
+          loading="lazy">
+        </figure>
+
+        <figure class="galeria_item galeria_item"
+        data-animacao="animate__fadeInRight">
+          <img src="assets/logo_camiseta.jpg" 
+          alt="Camisetas com logo bordada"
+          loading="lazy">
+        </figure>
+
+      
+        <figure class="galeria_item galeria_item--vertical"
+         data-animacao="animate__fadeInLeft">
+          <img src="assets/kit-5peças.jpg" 
+          alt="KIt com 5 peças personalidas com bordado"
+          loading="lazy">
+        </figure>
+
+         <figure class="galeria_item"
+          data-animacao="animate__fadeInRight">
+          <img src="assets/kit_fralda_de_ombro.jpg" 
+          alt="Pano de prato personalizado com bordado"
+          loading="lazy">
+        </figure>
+
+         <figure class="galeria_item"
+          data-animacao="animate__fadeInLeft">
+          <img src="assets/pano_de_prato.jpg" 
+          alt="Pano de prato personalizado com bordado"
+          loading="lazy">
+        </figure>
+
+        
+         <figure class="galeria_item"
+          data-animacao="animate__fadeInLeft">
+          <img src="assets/fralda_de_boca.jpg" 
+          alt="Kit fralda de boca personalizada com bordado"
+          loading="lazy">
+        </figure>
+      </div>
+     </section>
+    <!-- =================== FIM: GALERIA =================== -->
+
+     <!-- =================== INÍCIO: COMO ENCOMENDAR =================== -->
+      <section class="encomendar" id="encomendar"
+      aria-labelledby="titulo-encomendar">
+      <div class="container encomendar_cabecalho">
+        <h2 id="titulo-encomendar" data-animacao="animate__fadeInUp">
+          Do seu jeito, sem complicação
+          </h2>
+        </div>
+        <div class="encomendar__passos">
+          <section class="passo-1" data-animacao="animate__fadeInLeft">
+            <h3 id="titulo-encomendar">1</h3>
+            <h3 id="titulo-encomendar">
+              Inspire-se
+            </h3>
+            <p id="texto-encomendar">
+              Veja produtos e trabalhos <br>
+               que a Célia já produziu.
+            </p>
+          </section>
+
+          <section class="passo-2" data-animacao="animate__fadeInLeft">
+            <h3 id="titulo-encomendar">2</h3>
+            <h3 id="titulo-encomendar">
+              Conte sua ideia
+            </h3>
+            <p id="texto-encomendar">
+              Envie pelo WhatsApp<br>
+              o produto, nome,<br>
+              desenho, logo ou personalização <br>
+              desejada.
+            </p>
+          </section>
+
+          <section class="passo-3" data-animacao="animate__fadeInLeft">
+            <h3 id="titulo-encomendar">3</h3>
+            <h3 id="titulo-encomendar">
+              Receba seu <br>
+              orçamento
+            </h3>
+            <p id="texto-encomendar">
+              O preço é definido de <br>
+              acordo com os detalhes e a<br>
+               complexidade.
+            </p>
+          </section>
+
+          <section class="passo-4" data-animacao="animate__fadeInRight">
+            <h3 id="titulo-encomendar">4</h3>
+            <h3 id="titulo-encomendar">
+              Confirme
+            </h3>
+            <p id="texto-encomendar">
+              Após combinar os <br>
+              detalhes, é solicitado <br>
+              50% de sinal. 
+            </p>
+          </section>
+
+          <section class="passo-5" data-animacao="animate__fadeInRight">
+            <h3 id="titulo-encomendar">5</h3>
+            <h3 id="titulo-encomendar">
+              Aprovação
+            </h3>
+            <p id="texto-encomendar">
+              A personalização é <br>
+              confirmada antes <br>
+              da produção 
+            </p>
+          </section>
+
+          <section class="passo-6" data-animacao="animate__fadeInRight">
+            <h3 id="titulo-encomendar">6</h3>
+            <h3 id="titulo-encomendar">
+              Produção e entrega
+            </h3>
+            <p id="texto-encomendar">
+              Após finalizar a retirada ou forma<br>
+               de entrega é <br>
+              combinado com a Célia.
+            </p>
+          </section>
+        
+           <a class="botao botao--escuro" data-whatsapp href="https://wa.me/5511964062129" target="_blank" rel="noopener noreferrer" data-animacao="animate__fadeInUp">Começar meu pedido</a>
+          </div>
+        </div>
+      </section>
+      <!-- =================== FIM: COMO ENCOMENDAR =================== -->
+
+      <!-- =================== INÍCIO: DEPOIMENTOS =================== -->
+      <section class="depoimento" id="depoimento" aria-labelledby="titulo-depoimento">
+        <div class="container depoimento-cabecalho">
+          <h2 id="titulo-depoimento" data-animacao="animate__fadeInUp">
+           Quem recebe, conta melhor.
+          </h2>
+        </div>
+
+        <div class="depoimento-cliente">
+
+    <!-- Depoimento 1 -->
+     <article class="depo-1" data-animacao="animate__fadeInUp">
+
+      <p class="depoimento-texto">
+        Amei, tudo ficou muito lindo e impecável! 
+      </p>
+
+      <h3 class="depoimento-nome">
+        — Cliente da Célia
+      </h3>
+
+      <p class="depoimento-tipo">
+        Bordado personalizado
+      </p>
+
+     </article>
+
+    <!-- Controles do depoimento -->
+    <div class="depoimento-controles" data-animacao="animate__fadeInUp">
+
+      <button
+        class="depoimento-seta depoimento-seta--anterior"
+        type="button"
+        aria-label="Depoimento anterior">
+        &lt;
+      </button>
+
+      <button
+        class="depoimento-ponto"
+        type="button"
+        aria-label="Depoimento 1">
+      </button>
+
+      <button
+        class="depoimento-ponto"
+        type="button"
+        aria-label="Depoimento 2">
+      </button>
+
+      <button
+        class="depoimento-ponto"
+        type="button"
+        aria-label="Depoimento 3">
+      </button>
+
+      <button
+        class="depoimento-ponto depoimento-ponto--ativo"
+        type="button"
+        aria-label="Depoimento 4">
+      </button>
+
+      <button
+        class="depoimento-seta depoimento-seta--proximo"
+        type="button"
+        aria-label="Próximo depoimento">
+        &gt;
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- =================== FIM: DEPOIMENTOS =================== -->
+
+
+<!-- =================== INICIO: FAQ =================== -->
+
+<section class="duvidas" id="duvidas" aria-labelledby="titulo-duvidas">
+
+  <div class="container duvidas-cabecalho">
+    <h2 id="titulo-duvidas" data-animacao="animate__fadeInUp">
+      Antes de chamar a Célia...
+    </h2>
+  </div>
+
+  <div class="duvidas-cliente">
+
+    <!-- COLUNA 1 -->
+    <div class="duvidas-coluna" id="duv-coluna-1" data-animacao="animate__fadeInLeft">
+
+      <article class="duv-1 ac">
+        <h3 class="duv-pergunta ac-header">
+          <button class="ac-trigger">
+            Vocês bordam nomes?
+          </button>
+        </h3>
+
+        <div class="ac-panel">
+          <p class="ac-text">
+            Sim! A Célia faz bordados personalizados com nomes.
+          </p>
+        </div>
+      </article>
+
+
+      <article class="duv-2 ac">
+        <h3 class="duv-pergunta ac-header">
+          <button class="ac-trigger">
+            Posso enviar meu próprio desenho?
+          </button>
+        </h3>
+
+        <div class="ac-panel">
+          <p class="ac-text">
+            Sim! Você pode enviar seu desenho ou referência pelo WhatsApp.
+          </p>
+        </div>
+      </article>
+
+
+      <article class="duv-3 ac">
+        <h3 class="duv-pergunta ac-header">
+          <button class="ac-trigger">
+            Vocês fazem logos de empresas?
+          </button>
+        </h3>
+
+        <div class="ac-panel">
+          <p class="ac-text">
+            Sim! Também são feitos bordados personalizados de logos.
+          </p>
+        </div>
+      </article>
+
+
+      <article class="duv-4 ac">
+        <h3 class="duv-pergunta ac-header">
+          <button class="ac-trigger">
+            Posso escolher as cores do bordado?
+          </button>
+        </h3>
+
+        <div class="ac-panel">
+          <p class="ac-text">
+            Sim! As cores podem ser escolhidas de acordo com o projeto.
+          </p>
+        </div>
+      </article>
+
+
+      <article class="duv-5 ac">
+        <h3 class="duv-pergunta ac-header">
+          <button class="ac-trigger">
+            Vocês bordam bonés?
+          </button>
+        </h3>
+
+        <div class="ac-panel">
+          <p class="ac-text">
+            Sim! A Célia também trabalha com bordados personalizados em bonés.
+          </p>
+        </div>
+      </article>
+
+    </div>
+
+
+    <!-- COLUNA 2 -->
+    <div class="duvidas-coluna" id="duv-coluna-2" data-animacao="animate__fadeInRight">
+
+      <article class="duv-6 ac">
+        <h3 class="duv-pergunta ac-header">
+          <button class="ac-trigger">
+            O preço é fixo?
+          </button>
+        </h3>
+
+        <div class="ac-panel">
+          <p class="ac-text">
+            O valor depende do tipo de bordado e dos detalhes da personalização.
+          </p>
+        </div>
+      </article>
+
+
+      <article class="duv-7 ac">
+        <h3 class="duv-pergunta ac-header">
+          <button class="ac-trigger">
+            Preciso pagar entrada?
+          </button>
+        </h3>
+
+        <div class="ac-panel">
+          <p class="ac-text">
+            Sim. Para iniciar a encomenda, é necessário o pagamento de 50% do valor.
+          </p>
+        </div>
+      </article>
+
+
+      <article class="duv-8 ac">
+        <h3 class="duv-pergunta ac-header">
+          <button class="ac-trigger">
+            Existe quantidade mínima?
+          </button>
+        </h3>
+
+        <div class="ac-panel">
+          <p class="ac-text">
+            Não. Entre em contato para verificar as condições da sua encomenda.
+          </p>
+        </div>
+      </article>
+
+
+      <article class="duv-9 ac">
+        <h3 class="duv-pergunta ac-header">
+          <button class="ac-trigger">
+            Vocês fazem pedidos em quantidade?
+          </button>
+        </h3>
+
+        <div class="ac-panel">
+          <p class="ac-text">
+            Sim! Entre em contato para consultar as condições para pedidos maiores.
+          </p>
+        </div>
+      </article>
+
+
+      <article class="duv-10 ac">
+        <h3 class="duv-pergunta ac-header">
+          <button class="ac-trigger">
+            Vocês fazem entrega para outros estados?
+          </button>
+        </h3>
+
+        <div class="ac-panel">
+          <p class="ac-text">
+            Sim! O frete fica por conta do comprador.
+          </p>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =================== FIM: FAQ =================== -->
+
+<!-- =================== INÍCIO: ORÇAMENTO =================== -->
+
+<section class="secao secao--escura orcamento" id="orcamento" aria-labelledby="titulo-orcamento">
+    <div class="container orcamento__conteudo">
+        <div class="orcamento__intro" data-animacao="animate__fadeInLeft">
+            <h2 id="titulo-orcamento">Tem uma ideia em mente?</h2>
+            <h3>
+                <em>Vamos transformar ela em bordado.</em>
+            </h3>
+            <p>
+                Conte para a Célia o que você imaginou e receba
+                um orçamento personalizado.
+            </p>
+        </div>
+        <a class="botao botao--claro" data-whatsapp href="https://wa.me/5511964062129" target="_blank" rel="noopener noreferrer">
+            Entre em contato
+        </a>
+    </div>
+</section>
+
+<!-- =================== FIM: ORÇAMENTO =================== -->
+
+<!-- =================== INÍCIO: FOOTER =================== -->
+
+<footer class="rodape">
+    <div class="container rodape__conteudo">
+        <!-- Logo e localização -->
+        <div class="rodape__marca">
+
+            <img src="assets/logo_bordado.png" alt="Célia Bordados" class="rodape__logo">
+
+            <div class="rodape__mapa">
+               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3659.0526035163307!2d-46.4364052!3d-23.494614699999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce63dedb38803b%3A0x478b022baa83cd52!2sAvenida%20Marechal%20Tito%2C%20955%20-%20S%C3%A3o%20Miguel%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2008010-090!5e0!3m2!1spt-BR!2sbr!4v1789760213575!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </div>
+
+        <!-- Links -->
+        <div class="rodape__links">
+            <h3>Links</h3>
+            <a href="#produtos">Produtos</a>
+            <a href="#personalizacao">Personalização</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#encomendar">Como encomendar</a>
+            <a href="#duvidas">Dúvidas</a>
+        </div>
+
+        <!-- Contato -->
+        <div class="rodape__contato">
+            <h3>Contato</h3>
+            <a  href="https://wa.me/5511964062129" target="_blank" rel="noopener noreferrer">
+             WhatsApp
+            </a>
+            <a href="https://instagram.com/celiabordados_" target="_blank" rel="noopener noreferrer">
+                @celiabordados_
+            </a>
+            <a href="https://maps.app.goo.gl/Yx8yect1ZYcUhiSz6" target="_blank" rel="noopener noreferrer">
+                 Av. Marechal Tito, 955<br>
+                — São Miguel Paulista, SP
+            </a>
+           
+        </div>
+    </div>
+</footer>
+
+<!-- =================== FIM: FOOTER =================== -->
+  </main>
+
+  <!-- ====================== INÍCIO: MODAL ====================== -->
+  <!-- Concentra o detalhamento sem tirar o visitante da vitrine. -->
+  <div class="modal" data-modal hidden>
+    <div class="modal__fundo" data-fechar-modal></div>
+    <section class="modal__janela" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-describedby="modal-descricao">
+      <button class="modal__fechar" type="button" onclick="return true" data-fechar-modal aria-label="Fechar detalhes">×</button>
+      <div class="modal__imagem"><img data-modal-imagem src="" alt=""></div>
+      <div class="modal__conteudo">
+        <h2 id="modal-titulo" data-modal-titulo></h2>
+        <p class="modal__categoria" data-modal-categoria></p>
+        <p id="modal-descricao" data-modal-descricao></p>
+        <p class="modal__preco" data-modal-preco></p>
+        <dl class="modal__informacoes">
+          <div><dt>Prazo estimado</dt><dd>7 dias após a encomenda, sujeito à demanda</dd></div>
+          <div><dt>Pagamento</dt><dd>Pix, débito ou crédito - 50% antecipado</dd></div>
+          <div><dt>Encomenda</dt><dd>Frete por conta do comprador</dd></div>
+        </dl>
+        <p class="modal__aviso">Valor estimado. Consulte a Célia para confirmar tamanho, quantidade, material e acabamento. Caso a encomenda não possa ser realizada, o valor será devolvido.</p>
+        <a class="botao botao--escuro" data-modal-whatsapp href="https://wa.me/5511964062129" target="_blank" rel="noopener noreferrer">Pedir orçamento por WhatsApp</a>
+      </div>
+    </section>
+  </div>
+  <!-- ======================== FIM: MODAL ======================== -->
+
+  <!-- ================= INÍCIO: WHATSAPP FIXO ================= -->
+  <a class="whatsapp-fixo" data-whatsapp href="https://wa.me/5511964062129" target="_blank" rel="noopener noreferrer" aria-label="Falar com a Célia pelo WhatsApp"><img src="assets/whatsapp.svg" alt=""></a>
+  <!-- =================== FIM: WHATSAPP FIXO =================== -->
+
+  <!-- Biblioteca Accordion -->
+  <script src="https://unpkg.com/accordion-js@3.4.1/dist/accordion.min.js"></script>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
